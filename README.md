@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&animation=twinkling" alt="header" /> </p> <h1 align="center">Hai, saya Berlian Pragika Zahraan</h1> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Web+Developer;Fast+Learner;Open+Source+Enthusiast" alt="Typing SVG" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile+views&color=2f81f7&style=flat" alt="views" /> <img src="https://img.shields.io/github/followers/USERNAME?style=social" alt="followers" /> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&animation=twinkling" alt="header" /> </p> <h1 align="center">Hai, saya Berlian Pragika Zahraan</h1> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Web+Developer;Fast+Learner;Open+Source+Enthusiast" alt="Typing SVG" /> </p> <p align="center">
 ---
 
 ## 🙋‍♂️ Tentang Saya
@@ -31,3 +31,5 @@
 <p align="center">
   <i>"Satu baris kode hari ini, satu langkah lebih maju besok."</i> ✨
 </p>
+
+</p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" /> </p>
