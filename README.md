@@ -30,10 +30,6 @@
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 🚀 Proyek Pilihan
 
 | Proyek | Deskripsi | Teknologi |
