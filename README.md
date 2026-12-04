@@ -30,14 +30,6 @@
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
-## 🚀 Proyek Pilihan
-
-| Proyek | Deskripsi | Teknologi |
-|--------|-----------|-----------|
-| [**Nama Proyek 1**](https://github.com/USERNAME/repo-1) | Deskripsi singkat satu kalimat | `JavaScript` `React` |
-| [**Nama Proyek 2**](https://github.com/USERNAME/repo-2) | Deskripsi singkat satu kalimat | `Python` `Flask` |
-| [**Nama Proyek 3**](https://github.com/USERNAME/repo-3) | Deskripsi singkat satu kalimat | `HTML` `CSS` |
-
 ## 🤝 Mari Terhubung
 
 <p>
